@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Dog Food",
+    "category": "Dog",
+    "price": 2000.0,
+    "image": "assets/images/dog_food.png"
+  },
+  {
+    "id": 2,
+    "name": "Cat Toy",
+    "category": "Cat",
+    "price": 1500.0,
+    "image": "assets/images/cat_toy.png"
+  },
+  {
+    "id": 3,
+    "name": "Dog Food",
+    "category": "Dog",
+    "price": 6000,
+    "image": "assets/images/cat_toy.png"
+  },
+  {
+    "id": 4,
+    "name": "Cat Food",
+    "category": "Cat",
+    "price": 4500,
+    "image": "assets/images/cat_toy.png"
+  },
+  {
+    "id": 5,
+    "name": "Dog Food",
+    "category": "Dog",
+    "price": 6000,
+    "image": "assets/images/cat_toy.png"
+  },
+  {
+    "id": 6,
+    "name": "Cat Food",
+    "category": "Cat",
+    "price": 4500,
+    "image": "assets/images/cat_toy.png"
+  }
+]

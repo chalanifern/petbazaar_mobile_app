@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "140174631381",
+    "project_id": "petbazaar-f114d",
+    "storage_bucket": "petbazaar-f114d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140174631381:android:2465f377b4657a8dd9dd5c",
+        "android_client_info": {
+          "package_name": "com.example.petbazaar_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGSXmx3XIY2Y7zRuoCFeXXOzA_FfTlpjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140174631381:android:46901f054370aebbd9dd5c",
+        "android_client_info": {
+          "package_name": "com.ferna.petbazaar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGSXmx3XIY2Y7zRuoCFeXXOzA_FfTlpjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
